@@ -1,4 +1,3 @@
-
 package netology;
 
 public class Epic extends Task {
